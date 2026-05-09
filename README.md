@@ -73,29 +73,26 @@ amazon-product-review-analysis/
 
 --- 
 
-#```python
+```python
 # How to run this Project 
 
 1. Clone the repository 
 git clone https://github.com/bhagya21-tech/amazon-product-review-analysis.git
 
-2. Install dependencies 
+2. Install dependencies
+
 pip install -r requirements.txt 
 
-3. Run the streamlit app 
+3. Run the streamlit app
+   
 streamlit run app.py
 
 
 ```
-
----
-
-
-
 
 ## Author 
 
 **Bhagyashri Raut** 
 Aspiring Data Analyst | Python | Data visualization 
 
----
+
